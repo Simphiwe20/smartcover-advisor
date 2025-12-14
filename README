@@ -1,0 +1,134 @@
+🛡️ SmartCover Advisor
+
+SmartCover Advisor is an AI-assisted insurance recommendation microservice built for the Neutrinos Internal Hackathon 2025.
+It helps users quickly discover the most suitable insurance product by answering a few simple questions, supported by explainable AI insights.
+
+🚀 Features
+
+Simple user questionnaire (travel, home ownership, dependents, age)
+
+Rule-based insurance product recommendation
+
+AI-assisted explanation for recommendations
+
+Optional location-based context (with user consent)
+
+Lightweight, insurer-agnostic microservice
+
+Plug-and-play architecture for easy integration
+
+🧱 Tech Stack
+Frontend
+
+Lit (Web Components)
+
+Vanilla JavaScript
+
+HTML & CSS
+
+Backend
+
+Node.js (v16)
+
+Express.js
+
+OpenAI Responses API
+
+📁 Project Structure
+smartcover-advisor/
+│
+├── backend/
+│   ├── src/
+│   │   ├── controllers/
+│   │   │   └── advisor.controller.js
+│   │   ├── routes/
+│   │   │   └── smartcover.routes.js
+│   │   └── index.js
+│   └── package.json
+│
+├── frontend/
+│   ├── index.html
+│   ├── smartcover-form.js
+│   └── styles.css (optional / embedded)
+│
+└── README.md
+
+
+⚠️ Folder structure is intentionally simple to keep the solution lightweight and hackathon-friendly.
+
+⚙️ Setup Instructions
+1️⃣ Backend Setup
+cd backend
+npm install
+
+
+open a .env file:
+
+OPENAI_API_KEY= provided-key
+
+
+Start the backend:
+
+node src/index.js
+
+
+Backend runs on:
+
+http://localhost:3000
+
+2️⃣ Frontend Setup
+
+The frontend uses native ES modules (no build step).
+
+Simply open:
+
+frontend/index.html
+
+
+Or serve it via a local server:
+
+npx serve frontend
+
+🤖 AI Integration
+
+AI is called from the backend for security
+
+Frontend sends a structured prompt
+
+Backend forwards prompt to OpenAI
+
+Response is parsed safely and returned to UI
+
+AI usage is optional and can be toggled or extended without changing core logic.
+
+🔒 Security Notes
+
+OpenAI API key is never exposed to the frontend
+
+Location access is requested only with user consent
+
+Designed to be extended with authentication if needed
+
+🌱 Future Enhancements
+
+Document upload & AI extraction
+
+Advanced underwriting rules
+
+Multi-insurer product comparison
+
+Premium optimization
+
+Caching AI responses
+
+Neutrinos platform integration
+
+🏆 Hackathon Context
+
+Built for Neutrinos Internal Hackathon 2025
+Theme: AI + Insurance Innovation
+
+🙌 Author
+
+Developed by Simphiwe Nene
+Neutrinos | Hackathon 2025

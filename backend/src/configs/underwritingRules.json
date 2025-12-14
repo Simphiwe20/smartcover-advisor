@@ -1,0 +1,7 @@
+{
+  "ageFactor": [
+    { "min": 18, "max": 24, "factor": 1.2 },
+    { "min": 25, "max": 45, "factor": 1.0 },
+    { "min": 46, "max": 99, "factor": 1.3 }
+  ]
+}

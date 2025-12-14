@@ -1,0 +1,20 @@
+[
+  {
+    "id": "travel_basic",
+    "name": "Basic Travel Insurance",
+    "conditions": { "travels": true },
+    "basePremium": 150
+  },
+  {
+    "id": "home_standard",
+    "name": "Home Protection",
+    "conditions": { "homeOwner": true },
+    "basePremium": 250
+  },
+  {
+    "id": "life_family",
+    "name": "Family Life Cover",
+    "conditions": { "dependents": true },
+    "basePremium": 300
+  }
+]
