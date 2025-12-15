@@ -80,14 +80,10 @@ http://localhost:3000
 
 The frontend uses native ES modules (no build step).
 
-Simply open:
-
-frontend/index.html
-
-
-Or serve it via a local server:
-
-npx serve frontend
+Start the frontend:
+ 1. cd  fronted
+ 2. npm i
+ 3. npm run start
 
 🤖 AI Integration
 
