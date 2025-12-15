@@ -81,7 +81,7 @@ http://localhost:3000
 The frontend uses native ES modules (no build step).
 
 Start the frontend:
- 1. cd  fronted
+ 1. cd  frontend
  2. npm i
  3. npm run start
 
